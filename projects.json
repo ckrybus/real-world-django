@@ -1,7 +1,7 @@
 [
     {
         "desc": "Developer-first error tracking and performance monitoring",
-        "github_stars": 38893,
+        "github_stars": 40797,
         "home_url": "https://sentry.io",
         "name": "sentry",
         "repo_url": "https://github.com/getsentry/sentry",
@@ -24,8 +24,8 @@
         ]
     },
     {
-        "desc": "\ud83d\udd25 \ud83d\udd25 \ud83d\udd25 Open Source JIRA, Linear, Monday, and Asana Alternative. Plane helps you track your issues, epics, and product roadmaps in the simplest way possible.",
-        "github_stars": 29788,
+        "desc": "\ud83d\udd25 \ud83d\udd25 \ud83d\udd25 Open Source JIRA, Linear, Monday, and Asana Alternative. Plane helps you track your issues, epics, and cycles the easiest way on the planet.",
+        "github_stars": 35874,
         "home_url": "http://plane.so",
         "name": "plane",
         "repo_url": "https://github.com/makeplane/plane",
@@ -50,47 +50,51 @@
         ]
     },
     {
-        "desc": "\ud83e\udd94 PostHog provides open-source product analytics, session recording, feature flagging and A/B testing that you can self-host.",
-        "github_stars": 21465,
+        "desc": "A community-supported supercharged version of paperless: scan, index and archive all your physical documents",
+        "github_stars": 27312,
+        "home_url": "http://docs.paperless-ngx.com/",
+        "name": "paperless-ngx",
+        "repo_url": "https://github.com/paperless-ngx/paperless-ngx",
+        "tags": [
+            "angular",
+            "archiving",
+            "django",
+            "dms",
+            "document-management",
+            "document-management-system",
+            "machine-learning",
+            "ocr",
+            "optical-character-recognition",
+            "pdf"
+        ]
+    },
+    {
+        "desc": "\ud83e\udd94 PostHog provides open-source web & product analytics, session recording, feature flagging and A/B testing that you can self-host. Get started - free.",
+        "github_stars": 26389,
         "home_url": "https://posthog.com",
         "name": "posthog",
         "repo_url": "https://github.com/PostHog/posthog",
         "tags": [
             "ab-testing",
+            "ai-analytics",
             "analytics",
+            "cdp",
+            "data-warehouse",
             "experiments",
             "feature-flags",
             "javascript",
+            "product-analytics",
             "python",
             "react",
             "session-replay",
-            "typescript"
-        ]
-    },
-    {
-        "desc": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
-        "github_stars": 21356,
-        "home_url": "https://zulip.com",
-        "name": "zulip",
-        "repo_url": "https://github.com/zulip/zulip",
-        "tags": [
-            "apache",
-            "chat",
-            "collaboration",
-            "electron",
-            "foss",
-            "free",
-            "javascript",
-            "python",
-            "python3",
-            "react-native",
-            "slack",
-            "zulip"
+            "surveys",
+            "typescript",
+            "web-analytics"
         ]
     },
     {
         "desc": "\ud83d\uddc3 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more...",
-        "github_stars": 21217,
+        "github_stars": 23824,
         "home_url": "https://archivebox.io",
         "name": "ArchiveBox",
         "repo_url": "https://github.com/ArchiveBox/ArchiveBox",
@@ -118,8 +122,29 @@
         ]
     },
     {
+        "desc": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
+        "github_stars": 22782,
+        "home_url": "https://zulip.com",
+        "name": "zulip",
+        "repo_url": "https://github.com/zulip/zulip",
+        "tags": [
+            "apache",
+            "chat",
+            "collaboration",
+            "electron",
+            "foss",
+            "free",
+            "javascript",
+            "python",
+            "python3",
+            "react-native",
+            "slack",
+            "zulip"
+        ]
+    },
+    {
         "desc": "Saleor Core: the high performance, composable, headless commerce API.",
-        "github_stars": 20682,
+        "github_stars": 21530,
         "home_url": "https://saleor.io",
         "name": "saleor",
         "repo_url": "https://github.com/saleor/saleor",
@@ -128,9 +153,9 @@
             "checkout",
             "commerce",
             "composable",
+            "e-commerce",
             "ecommerce",
             "graphql",
-            "hacktoberfest",
             "headless",
             "headless-commerce",
             "multichannel",
@@ -145,27 +170,8 @@
         ]
     },
     {
-        "desc": "A community-supported supercharged version of paperless: scan, index and archive all your physical documents",
-        "github_stars": 19849,
-        "home_url": "https://docs.paperless-ngx.com",
-        "name": "paperless-ngx",
-        "repo_url": "https://github.com/paperless-ngx/paperless-ngx",
-        "tags": [
-            "angular",
-            "archiving",
-            "django",
-            "dms",
-            "document-management",
-            "document-management-system",
-            "machine-learning",
-            "ocr",
-            "optical-character-recognition",
-            "pdf"
-        ]
-    },
-    {
         "desc": "A Django content management system focused on flexibility and user experience",
-        "github_stars": 18155,
+        "github_stars": 19224,
         "home_url": "https://wagtail.org",
         "name": "wagtail",
         "repo_url": "https://github.com/wagtail/wagtail",
@@ -179,7 +185,7 @@
     },
     {
         "desc": "The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/free-netbox-cloud/",
-        "github_stars": 16004,
+        "github_stars": 17511,
         "home_url": "http://netboxlabs.com/oss/netbox/",
         "name": "netbox",
         "repo_url": "https://github.com/netbox-community/netbox",
@@ -199,7 +205,7 @@
     },
     {
         "desc": "Annotate better with CVAT, the industry-leading data engine for machine learning. Used and trusted by teams at any scale, for data of any scale.",
-        "github_stars": 12400,
+        "github_stars": 13691,
         "home_url": "https://cvat.ai",
         "name": "cvat",
         "repo_url": "https://github.com/cvat-ai/cvat",
@@ -228,7 +234,7 @@
     },
     {
         "desc": "The easy-to-use and developer-friendly enterprise CMS powered by Django ",
-        "github_stars": 10165,
+        "github_stars": 10438,
         "home_url": "http://www.django-cms.org",
         "name": "django-cms",
         "repo_url": "https://github.com/django-cms/django-cms",
@@ -243,7 +249,7 @@
     },
     {
         "desc": "Open source annotation tool for machine learning practitioners.",
-        "github_stars": 9492,
+        "github_stars": 9968,
         "home_url": "",
         "name": "doccano",
         "repo_url": "https://github.com/doccano/doccano",
@@ -264,7 +270,7 @@
     },
     {
         "desc": "Open-source cron job and background task monitoring service, written in Python & Django",
-        "github_stars": 8210,
+        "github_stars": 8875,
         "home_url": "https://healthchecks.io",
         "name": "healthchecks",
         "repo_url": "https://github.com/healthchecks/healthchecks",
@@ -279,7 +285,7 @@
     },
     {
         "desc": "The source code that powers readthedocs.org",
-        "github_stars": 8018,
+        "github_stars": 8162,
         "home_url": "https://readthedocs.org/",
         "name": "readthedocs.org",
         "repo_url": "https://github.com/readthedocs/readthedocs.org",
@@ -293,7 +299,7 @@
     },
     {
         "desc": "The Open edX LMS & Studio, powering education sites around the world!",
-        "github_stars": 7385,
+        "github_stars": 7703,
         "home_url": "https://openedx.org",
         "name": "edx-platform",
         "repo_url": "https://github.com/openedx/edx-platform",
@@ -305,7 +311,7 @@
     },
     {
         "desc": "A self-hosted open source photo management service. This is the repository of the backend.",
-        "github_stars": 6907,
+        "github_stars": 7304,
         "home_url": "",
         "name": "librephotos",
         "repo_url": "https://github.com/LibrePhotos/librephotos",
@@ -321,7 +327,7 @@
     },
     {
         "desc": "NewsBlur is a personal news reader that brings people together to talk about the world. A new sound of an old instrument.",
-        "github_stars": 6857,
+        "github_stars": 7070,
         "home_url": "http://www.newsblur.com",
         "name": "NewsBlur",
         "repo_url": "https://github.com/samuelclay/NewsBlur",
@@ -340,7 +346,7 @@
     },
     {
         "desc": "Domain-driven e-commerce for Django",
-        "github_stars": 6266,
+        "github_stars": 6389,
         "home_url": "http://oscarcommerce.com",
         "name": "django-oscar",
         "repo_url": "https://github.com/django-oscar/django-oscar",
@@ -353,7 +359,7 @@
     },
     {
         "desc": "A highly scalable real-time graphing system",
-        "github_stars": 5888,
+        "github_stars": 5971,
         "home_url": "http://graphite.readthedocs.org/",
         "name": "graphite-web",
         "repo_url": "https://github.com/graphite-project/graphite-web",
@@ -368,9 +374,9 @@
         ]
     },
     {
-        "desc": "Open Source Feature Flagging and Remote Config Service. Host on-prem or use our hosted version at https://flagsmith.com/",
-        "github_stars": 4801,
-        "home_url": "https://flagsmith.com/",
+        "desc": "Flagsmith is an open source feature flagging and remote config service. Self-host or use our hosted version at https://app.flagsmith.com.",
+        "github_stars": 5616,
+        "home_url": "https://www.flagsmith.com",
         "name": "flagsmith",
         "repo_url": "https://github.com/Flagsmith/flagsmith",
         "tags": [
@@ -396,7 +402,7 @@
     },
     {
         "desc": "Developer-friendly incident response with brilliant Slack integration",
-        "github_stars": 3473,
+        "github_stars": 3729,
         "home_url": "",
         "name": "oncall",
         "repo_url": "https://github.com/grafana/oncall",
@@ -412,7 +418,7 @@
     },
     {
         "desc": "Mail hosting made simple",
-        "github_stars": 3039,
+        "github_stars": 3234,
         "home_url": "https://modoboa.org",
         "name": "modoboa",
         "repo_url": "https://github.com/modoboa/modoboa",
@@ -432,7 +438,7 @@
     },
     {
         "desc": "Social reading and reviewing, decentralized with ActivityPub",
-        "github_stars": 2242,
+        "github_stars": 2439,
         "home_url": "http://joinbookwyrm.com/",
         "name": "bookwyrm",
         "repo_url": "https://github.com/bookwyrm-social/bookwyrm",
@@ -448,33 +454,8 @@
         ]
     },
     {
-        "desc": "Open Source CRM based on Django",
-        "github_stars": 1943,
-        "home_url": "https://bottlecrm.io",
-        "name": "Django-CRM",
-        "repo_url": "https://github.com/MicroPyramid/Django-CRM",
-        "tags": [
-            "crm",
-            "crm-online",
-            "crm-platform",
-            "crm-system",
-            "django",
-            "django-crm",
-            "open-source",
-            "python3"
-        ]
-    },
-    {
-        "desc": "Source code to djangoproject.com",
-        "github_stars": 1877,
-        "home_url": "https://www.djangoproject.com/",
-        "name": "djangoproject.com",
-        "repo_url": "https://github.com/django/djangoproject.com",
-        "tags": []
-    },
-    {
         "desc": "Ticket shop application for conferences, festivals, concerts, tech events, shows, exhibitions, workshops, barcamps, etc.",
-        "github_stars": 1841,
+        "github_stars": 2065,
         "home_url": "https://pretix.eu",
         "name": "pretix",
         "repo_url": "https://github.com/pretix/pretix",
@@ -492,8 +473,33 @@
         ]
     },
     {
+        "desc": "Open Source CRM based on Django",
+        "github_stars": 2043,
+        "home_url": "https://bottlecrm.io",
+        "name": "Django-CRM",
+        "repo_url": "https://github.com/MicroPyramid/Django-CRM",
+        "tags": [
+            "crm",
+            "crm-online",
+            "crm-platform",
+            "crm-system",
+            "django",
+            "django-crm",
+            "open-source",
+            "python3"
+        ]
+    },
+    {
+        "desc": "Source code to djangoproject.com",
+        "github_stars": 1941,
+        "home_url": "https://www.djangoproject.com/",
+        "name": "djangoproject.com",
+        "repo_url": "https://github.com/django/djangoproject.com",
+        "tags": []
+    },
+    {
         "desc": "An extensible and friendly code review tool for projects and companies of all sizes.",
-        "github_stars": 1564,
+        "github_stars": 1617,
         "home_url": "https://www.reviewboard.org/",
         "name": "reviewboard",
         "repo_url": "https://github.com/reviewboard/reviewboard",
@@ -507,7 +513,7 @@
     },
     {
         "desc": "Askbot is a Django/Python Q&A forum. **Contributors README**: https://github.com/ASKBOT/askbot-devel#how-to-contribute. Commercial hosting of Askbot and support are available at https://askbot.com",
-        "github_stars": 1564,
+        "github_stars": 1572,
         "home_url": "",
         "name": "askbot-devel",
         "repo_url": "https://github.com/ASKBOT/askbot-devel",
@@ -520,7 +526,7 @@
     },
     {
         "desc": "Source code for python.org",
-        "github_stars": 1505,
+        "github_stars": 1554,
         "home_url": "https://www.python.org",
         "name": "pythondotorg",
         "repo_url": "https://github.com/python/pythondotorg",
@@ -531,7 +537,7 @@
     },
     {
         "desc": "Platform for Mozilla Support",
-        "github_stars": 1311,
+        "github_stars": 1403,
         "home_url": "https://mozilla.github.io/kitsune/",
         "name": "kitsune",
         "repo_url": "https://github.com/mozilla/kitsune",
@@ -539,7 +545,7 @@
     },
     {
         "desc": "Making mozilla.org awesome, one pebble at a time",
-        "github_stars": 1178,
+        "github_stars": 1277,
         "home_url": "https://www.mozilla.org",
         "name": "bedrock",
         "repo_url": "https://github.com/mozilla/bedrock",
@@ -555,7 +561,7 @@
     },
     {
         "desc": "Django Packages is a directory of reusable apps, sites, tools, and more for your Django projects.",
-        "github_stars": 780,
+        "github_stars": 858,
         "home_url": "https://djangopackages.org",
         "name": "djangopackages",
         "repo_url": "https://github.com/djangopackages/djangopackages",
@@ -567,7 +573,7 @@
     },
     {
         "desc": null,
-        "github_stars": 585,
+        "github_stars": 693,
         "home_url": null,
         "name": "taiga-back",
         "repo_url": "https://github.com/taigaio/taiga-back",
@@ -575,7 +581,7 @@
     },
     {
         "desc": "Froide Theme for fragdenstaat.de",
-        "github_stars": 125,
+        "github_stars": 140,
         "home_url": "https://fragdenstaat.de",
         "name": "fragdenstaat_de",
         "repo_url": "https://github.com/okfde/fragdenstaat_de",
