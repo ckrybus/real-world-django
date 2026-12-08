@@ -1,7 +1,7 @@
 [
     {
         "desc": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
-        "github_stars": 63944,
+        "github_stars": 63948,
         "home_url": "http://plane.so",
         "name": "plane",
         "repo_url": "https://github.com/makeplane/plane",
@@ -594,6 +594,19 @@
         "name": "taiga-back",
         "repo_url": "https://github.com/taigaio/taiga-back",
         "tags": []
+    },
+    {
+        "desc": "Django project protecting American consumers",
+        "github_stars": 331,
+        "home_url": "https://www.consumerfinance.gov/",
+        "name": "consumerfinance.gov",
+        "repo_url": "https://github.com/cfpb/consumerfinance.gov",
+        "tags": [
+            "django",
+            "hacktoberfest",
+            "python",
+            "wagtail"
+        ]
     },
     {
         "desc": "Froide Theme for fragdenstaat.de",

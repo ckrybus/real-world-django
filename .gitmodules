@@ -168,3 +168,8 @@
 	url = git@github.com:django-oscar/django-oscar.git
 	branch = master
 	shallow = true
+[submodule "apps/consumerfinance.gov"]
+	path = apps/consumerfinance.gov
+	url = git@github.com:cfpb/consumerfinance.gov.git
+	branch = main
+	shallow = true

@@ -42,7 +42,8 @@ learning aid. You&rsquo;ll find the source code in the [`apps/`](apps/) subdirec
 31. **bedrock** - ([Repo](https://github.com/mozilla/bedrock), [Home](https://www.mozilla.org)) Making mozilla.org awesome, one pebble at a time`(css, django, firefox, html, javascript, mozilla, python)`
 32. **djangopackages** - ([Repo](https://github.com/djangopackages/djangopackages), [Home](https://djangopackages.org)) Django Packages is a directory of reusable apps, sites, tools, and more for your Django projects.`(django, packaging, python)`
 33. **taiga-back** - ([Repo](https://github.com/taigaio/taiga-back)) None
-34. **fragdenstaat_de** - ([Repo](https://github.com/okfde/fragdenstaat_de), [Home](https://fragdenstaat.de)) Froide Theme for fragdenstaat.de`(fragdenstaat)`
+34. **consumerfinance.gov** - ([Repo](https://github.com/cfpb/consumerfinance.gov), [Home](https://www.consumerfinance.gov/)) Django project protecting American consumers`(django, hacktoberfest, python, wagtail)`
+35. **fragdenstaat_de** - ([Repo](https://github.com/okfde/fragdenstaat_de), [Home](https://fragdenstaat.de)) Froide Theme for fragdenstaat.de`(fragdenstaat)`
 
 ## How to install on your computer
 
