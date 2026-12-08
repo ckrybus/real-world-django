@@ -70,7 +70,7 @@
 	shallow = true
 [submodule "apps/edx-platform"]
 	path = apps/edx-platform
-	url = git@github.com:openedx/edx-platform.git
+	url = git@github.com:openedx/openedx-platform.git
 	branch = master
 	shallow = true
 [submodule "apps/modoboa"]
@@ -135,7 +135,7 @@
 	shallow = true
 [submodule "apps/oncall"]
 	path = apps/oncall
-	url = git@github.com:grafana/oncall.git
+	url = git@github.com:grafana-cold-storage/oncall.git
 	branch = dev
 	shallow = true
 [submodule "apps/graphite-web"]
@@ -145,7 +145,7 @@
 	shallow = true
 [submodule "apps/Django-CRM"]
 	path = apps/Django-CRM
-	url = git@github.com:MicroPyramid/Django-CRM.git
+	url = git@github.com:Django-CRM/Django-CRM.git
 	branch = master
 	shallow = true
 [submodule "apps/wagtail"]
