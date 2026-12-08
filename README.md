@@ -46,7 +46,8 @@ learning aid. You&rsquo;ll find the source code in the [`apps/`](apps/) subdirec
 
 ## How to install on your computer
 
-Make sure you have enough free disk space available. Currently ~28GB are needed.
+The Django apps are linked to as git submodules. By default they are cloned shallow
+(only the latest commit, `shallow = true` in `.gitmodules`), which keeps the download small.
 
 ```bash
 # Clone this git repo:
@@ -54,12 +55,22 @@ git clone git@github.com:ckrybus/real-world-django.git
 
 cd real-world-django/
 
-# The Django apps are linked to as git submodules.
-# This will take some time...(see comment below for possible speedup)
-git submodule update --init
+# Fetch the Django apps (latest commit only), several in parallel:
+git submodule update --init --jobs 8
+```
 
-# OR If you've got git 2.9+ installed try to run updates in parallel:
-# git submodule update --init --jobs 4
+If you want more history, pick one of these instead of the last command:
+
+```bash
+# Last 100 commits of each app:
+git submodule update --init --jobs 8 --depth 100
+
+# Full history, but file contents of old commits are downloaded on demand
+# (git log works fully, blame/diff of old revisions fetch as needed):
+git submodule update --init --jobs 8 --filter=blob:none --no-recommend-shallow
+
+# Full history of everything (needs +28GB of free disk space):
+git submodule update --init --jobs 8 --no-recommend-shallow
 ```
 
 ## Other Real World Codebase Collections
@@ -97,7 +108,8 @@ Given a GitHub repo for a Django app `githubuser/foo`:
 
 ```bash
 # Inside the project root:
-git submodule add -b default_branchname git@github.com:githubuser/foo.git apps/foo
+git submodule add --depth 1 -b default_branchname git@github.com:githubuser/foo.git apps/foo
+git config -f .gitmodules submodule.apps/foo.shallow true
 ```
 
 ### Updating the Django apps submodules to latest
@@ -108,8 +120,8 @@ and don't stay in sync with the latest revision.
 To update the revisions, run:
 
 ```bash
-# This will take some time:
-git submodule foreach git pull
+# Fetches the latest commit of each app's configured branch (stays shallow):
+git submodule update --remote --depth 1 --jobs 8
 ```
 
 ---
