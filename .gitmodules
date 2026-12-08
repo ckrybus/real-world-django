@@ -11,7 +11,7 @@
 [submodule "apps/NewsBlur"]
 	path = apps/NewsBlur
 	url = git@github.com:samuelclay/NewsBlur.git
-	branch = master
+	branch = main
 	shallow = true
 [submodule "apps/reviewboard"]
 	path = apps/reviewboard
@@ -116,7 +116,7 @@
 [submodule "apps/netbox"]
 	path = apps/netbox
 	url = git@github.com:netbox-community/netbox.git
-	branch = develop
+	branch = main
 	shallow = true
 [submodule "apps/cvat"]
 	path = apps/cvat
@@ -161,7 +161,7 @@
 [submodule "apps/django-cms"]
 	path = apps/django-cms
 	url = git@github.com:django-cms/django-cms.git
-	branch = develop
+	branch = main
 	shallow = true
 [submodule "apps/django-oscar"]
 	path = apps/django-oscar
