@@ -48,7 +48,7 @@ learning aid. You&rsquo;ll find the source code in the [`apps/`](apps/) subdirec
 ## How to install on your computer
 
 The Django apps are linked to as git submodules. By default they are cloned shallow
-(only the latest commit, `shallow = true` in `.gitmodules`), which keeps the download small.
+(only the latest commit, `shallow = true` in `.gitmodules`), which keeps the download small (~8GB).
 
 ```bash
 # Clone this git repo:
